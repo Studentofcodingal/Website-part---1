@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .navbar {
+            display: flex;
+            position: sticky;
+            align-items: center;
+            justify-content: space-between;
+            top: 0px;
+            background: rgb(255 127 39);
+            background-blend-mode: darken;
+            background-size: cover;
+            color: white;
+            padding: 10px 20px;
+        }
+        .navlist {
+            display: flex;
+            list-style: none;
+        }
+        .nav-list li {
+            margin-right: 20px;
+        }
+        .nav-list li:last-child {
+            margin-right: 0;
+        }
+        .nav-list li a {
+            text-decoration: none;
+            color: white;
+            font-size: 10px;
+            transition: color 0.3s ease-in-out;
+        }
+        .nav-list li a:hover {
+            color: #ffd700;
+            /* Change the color on hover*/
+        }
+        .rightNav {
+            text-align: right;
+        }
+        #search {
+            padding: 0px;
+            font-size: 16px;
+            border: 2px solid #fff;
+            border-radius: 5px;
+        }
+        .btn {
+            background-color: #ffd700;
+            color: #000;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease-in-out;
+        }
+        .btn:hover {
+            background-color: #000;
+            color: #ffd700;
+        }
+        nav {
+            background-color: white;
+            padding: 10px;
+        }
+                ul {
+            list-style-type: none;
+            padding: 0;
+            color: aquamarine;
+        }
+                body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        footer {
+            display: flex;
+            justify-content: space-around;
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+        }
+        .column {
+            width: 27%;
+        }
+        p {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+            color: aquamarine;
+        }
+        li {
+            margin-bottom: 5px;
+            color: teal;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        p {
+            color: salmon;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="rightNav">
+            <input type="text" name="search" placeholder="Search">
+            <button class="btn btn-sm">Search</button>
+        </div>
+    </nav>
+
+        <center><h1>Game Maker</h1></center>
+
+        <code>The Ultimate Game Maker Company</code>
+        <br><br><br>
+
+        <code>Join Us To Make Millions of your Games</code>
+        
+        <br><br><br>
+
+        <img src="Games.jpeg" style="float: right;margin-bottom: 15px;">
+        <br><br>
+        <img src="Games1.png" style="float: right;margin-bottom: 15px;">
+
+        <code>Ideas for your Games</code>
+        <br><br><br>
+        <ul>
+            <li>Tic-Tac-Toe: A simple grid-based game that is an excellent beginner's project for learning how to handle game logic and track player turns.</li>
+            <li>Snake: The classic arcade game where the player controls a growing snake, eats food, and avoids obstacles.</li>
+            <li> Hangman: A word-guessing game that focuses on manipulating text and handling user input.</li>
+            <li>Memory Card Game: A concentration game where players match pairs of cards, perfect for learning about state management and event handling.</li>
+            <li>Whack-a-Mole: A game that tests a player's reaction time by having them hit targets that randomly appear on the screen.</li>
+            <li>Interactive Story Games: Text-based "choose your own adventure" games that use HTML links to navigate between different story paths. </li>
+        </ul>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <footer>
+        <div class="column">
+            <p>Company</p>
+            <ul>
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>Privacy Policy</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <p>Learn</p>
+            <ul>
+                <li>Algorithms</li>
+                <li>Data Structures</li>
+                <li>Languages</li>
+                <li>Cs Subjects</li>
+                <li>Video Tutorials</li>
+            </ul>
+        </div>
+
+        <div class="column">
+            <p>Practise</p>
+            <ul>
+                <li>Company-wise</li>
+                <li>Topic-wise</li>
+                <li>Contests</li>
+                <li>Subjective Questions</li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
